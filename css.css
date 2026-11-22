@@ -1,0 +1,117 @@
+* {
+    font-family: "Orbitron", sans-serif;
+    color: whitesmoke;
+}
+
+body {
+    margin: 0px;
+}
+
+.maindiv {
+    display: flex;
+    justify-content: center;
+    align-items: left;
+    gap: 5em;
+    flex-direction: column;
+}
+
+.navDiv {
+    display: flex;
+    width: 500px;
+}
+
+header h1 {
+
+    text-align: center;
+    color: whitesmoke;
+}
+
+.maindiv>.menuBar {
+    display: flex;
+    justify-content: center;
+    background-color: rgb(226, 0, 0);
+    height: 80px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 50px;
+    align-items: center;
+    transform: skew(15deg) translateX(calc((sibling-index() - 1) * 50px));
+    width: 100%;
+}
+
+.menuBarBlack {
+    display: flex;
+    justify-content: center;
+    background-color: black;
+    height: 80px;
+    font-size: large;
+    align-items: center;
+    transform: skew(170deg) translateX(calc((sibling-index() - 1) * -30px));
+    width: 80%;
+    float: right;
+    margin-bottom: 3em;
+    animation: floatin .5s backwards ease-out calc(sibling-index()*.2s);
+}
+
+@keyframes floatin {
+    0% {
+        transform: translateX(-1000px)
+    }
+
+    100% {
+        transform: translateX(calc((sibling-index() - 1) * -30px));
+    }
+}
+
+
+.bodyHome {
+    /* background-image: url('media/home.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed; */
+
+    background-color: black;
+}
+
+.page {
+    /* background-image: url('media/page2.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed; */
+    background-color: black;
+}
+
+.pageSplit {
+    display: inline-block;
+    width: 30vw
+}
+
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+.contentBox {
+    float: right;
+    width: 65vw;
+}
+
+.diag {
+    position: absolute;
+    background-color: rgb(226, 0, 0);
+    transform: skew(170deg);
+    height: 100%;
+    width: 35vw;
+    left: -200px
+}
+
+.homeDiag {
+    position: absolute;
+    background-color: rgb(226, 0, 0);
+    transform: skew(15deg);
+    height: 100%;
+    width: 35vw;
+    right: -200px
+}
