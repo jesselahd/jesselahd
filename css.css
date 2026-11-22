@@ -21,12 +21,12 @@ body {
 }
 
 header h1 {
-
     text-align: center;
     color: whitesmoke;
 }
 
 .maindiv>.menuBar {
+    transform: skew(15deg);
     display: flex;
     justify-content: center;
     background-color: rgb(226, 0, 0);
@@ -34,7 +34,7 @@ header h1 {
     font-family: Verdana, Geneva, Tahoma, sans-serif;
     font-size: 50px;
     align-items: center;
-    transform: skew(15deg) translateX(calc((sibling-index() - 1) * 50px));
+    transform: translateX(calc((sibling-index() - 1) * 50px));
     width: 100%;
 }
 
